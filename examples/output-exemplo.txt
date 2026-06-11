@@ -1,0 +1,29 @@
+=== Sistema de Gestão de Leilões Online ===
+
+-- Criar Utilizadores --
+Vendedor criado com id: 1
+Comprador 1 criado com id: 2
+Comprador 2 criado com id: 3
+
+-- Criar Leilão --
+Leilão criado com id: 1
+
+-- Publicar Leilão --
+Leilão 1 está agora: ATIVO
+
+-- Licitações --
+Licitação de Maria (150€): aceite (id=1)
+Licitação de Rui (120€): rejeitada - valor insuficiente
+Licitação de Rui (200€): aceite (id=2)
+
+-- Encerrar Leilão --
+Leilão encerrado com vencedor: Rui Costa
+Valor final: 200.0€
+
+-- Notificações --
+Notificações enviadas.
+
+-- Arquivar Leilão --
+Estado final do leilão: ARQUIVADO
+
+=== Fim do cenário ===
